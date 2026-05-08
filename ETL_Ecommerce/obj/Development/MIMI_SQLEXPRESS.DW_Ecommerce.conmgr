@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="MIMI_SQLEXPRESS.DW_Ecommerce"
+  DTS:DTSID="{E8C02F6C-C9A5-496F-B1E9-58429DDB8530}"
+  DTS:CreationName="ADO">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=DW_Ecommerce;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-ETL_Ecommerce-{E8C02F6C-C9A5-496F-B1E9-58429DDB8530}MIMI\SQLEXPRESS.DW_Ecommerce;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

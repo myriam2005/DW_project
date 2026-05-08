@@ -1,0 +1,1 @@
+SELECT TOP 5 SaleDate, DateKey FROM Staging_Sales;
